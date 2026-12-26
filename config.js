@@ -4,5 +4,5 @@
 window.PORTFOLIO_CONFIG = {
   orcid: "https://orcid.org/0009-0001-9847-9595",
   scholar: "https://scholar.google.com/citations?hl=tr&user=T755ZWIAAAAJ",
-  contactEndpoint: "" // paste the deployed Apps Script web app URL ending in /exec
+  contactEndpoint: "https://script.google.com/macros/s/AKfycbyu4RG52oyqbv70RDzhG5fmHeEey8BXZ0WFtrrr8oRhypQ7Ib3SshdrrOs8UPsX3oUl/exec" // paste the deployed Apps Script web app URL ending in /exec
 };
