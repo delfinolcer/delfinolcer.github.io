@@ -1,8 +1,8 @@
-/* EDIT THESE THREE URLs AFTER CREATING YOUR ACCOUNTS / MAIL WEB APP.
+/* UPDATE PROFILE URLs IF NEEDED; ADD THE MAIL WEB APP URL.
    Do not put passwords, access tokens, API secrets or private credentials here.
    The GitHub repository is public. */
 window.PORTFOLIO_CONFIG = {
-  orcid: "",          // e.g. https://orcid.org/0000-0000-0000-0000
-  scholar: "",        // e.g. https://scholar.google.com/citations?user=YOUR_PROFILE_ID
+  orcid: "https://orcid.org/0009-0001-9847-9595",
+  scholar: "https://scholar.google.com/citations?hl=tr&user=T755ZWIAAAAJ",
   contactEndpoint: "" // paste the deployed Apps Script web app URL ending in /exec
 };
