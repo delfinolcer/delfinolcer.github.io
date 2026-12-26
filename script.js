@@ -13,6 +13,16 @@
   document.addEventListener("keydown", e => {if(e.key === "Escape" && nav.classList.contains("open")){closeMenu();menu.focus();}});
   window.matchMedia("(min-width: 701px)").addEventListener("change", closeMenu);
 
+  // Sticky headers must not be used as scroll targets. Scroll the document itself.
+  document.querySelectorAll('a[href="#top"]').forEach(link => {
+    link.addEventListener("click", event => {
+      event.preventDefault();
+      closeMenu();
+      const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      window.scrollTo({ top: 0, left: 0, behavior: reduceMotion ? "instant" : "smooth" });
+    });
+  });
+
   // Only accept profile links from the requested services.
   function profileURL(value, type) {
     try {
